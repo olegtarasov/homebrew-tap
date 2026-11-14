@@ -1,8 +1,8 @@
 class YabaiNg < Formula
   desc "Personal fork of yabai with managed spaces"
   homepage "https://github.com/olegtarasov/yabai-ng"
-  url "https://github.com/olegtarasov/yabai-ng/releases/download/v27.0.6/yabai-ng-v27.0.6.tar.gz"
-  sha256 "91cee19ff819a6e4b2c98233d4322738057546ebdafed78de184548ca7f244f4"
+  url "https://github.com/olegtarasov/yabai-ng/releases/download/v27.1.0/yabai-ng-v27.1.0.tar.gz"
+  sha256 "2e0f09b069be5bddc1538e9e33f8181d167f35d842ad25df480d4e03cc1b0d57"
   head "https://github.com/olegtarasov/yabai-ng.git", branch: "master"
 
   depends_on :macos => :big_sur
