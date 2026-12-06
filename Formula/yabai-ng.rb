@@ -1,8 +1,8 @@
 class YabaiNg < Formula
   desc "Personal fork of yabai with managed spaces"
   homepage "https://github.com/olegtarasov/yabai-ng"
-  url "https://github.com/olegtarasov/yabai-ng/releases/download/v27.2.0/yabai-ng-v27.2.0.tar.gz"
-  sha256 "750054ff482f5ce7ec44a16e1455a80d77895641eb529c5f2402e82518f5203c"
+  url "https://github.com/olegtarasov/yabai-ng/releases/download/v27.3.0/yabai-ng-v27.3.0.tar.gz"
+  sha256 "06a013dd635b6817c588fb86ac1b9c069c256d25b1b0608ca59988cac4974eb5"
   head "https://github.com/olegtarasov/yabai-ng.git", branch: "master"
 
   depends_on :macos => :big_sur
@@ -30,6 +30,9 @@ class YabaiNg < Formula
 
     If you want yabai to be managed by launchd (start automatically upon login):
       yabai --start-service
+
+    For app icons in the built-in indicator bar, install the font:
+      brew install --cask font-sketchybar-app-font
 
     When running as a launchd service logs will be found in:
       /tmp/yabai_<user>.[out|err].log
